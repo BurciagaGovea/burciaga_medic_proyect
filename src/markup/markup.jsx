@@ -31,7 +31,7 @@ class Markup extends Component{
 			<>	
 			
 				{/* {<BrowserRouter basename={'/react/'}> */}
-				<BrowserRouter>
+				<BrowserRouter basename={process.env.PUBLIC_URL}>
 					
 					<Routes>
 						
